@@ -1,0 +1,35 @@
+{
+  "title": "GPU Status",
+  "description": "GPU Status Bar settings.",
+  "jupyter.lab.setting-icon": "ui-components:run",
+  "jupyter.lab.shortcuts": [],
+  "properties": {
+    "refreshRate": {
+      "type": "integer",
+      "title": "Refresh Rate (seconds)",
+      "description": "How often to poll the GPU status (minimum 1s).",
+      "default": 5,
+      "minimum": 1
+    },
+    "storagePath": {
+      "type": "string",
+      "title": "Storage Path",
+      "description": "Directory (relative to Jupyter root) where the extension stores temporary metrics. Example: 'jupyter_gpu_stats' or '.local/gpu_stats'.",
+      "default": "jupyter_gpu_stats"
+    },
+    "autoRestart": {
+      "type": "boolean",
+      "title": "Auto-Restart Daemon",
+      "description": "Automatically restart the background collector if it stops responding for more than 30 seconds.",
+      "default": true
+    },
+    "triggerRestart": {
+       "type": "boolean",
+       "title": "Trigger Manual Sync/Restart",
+       "description": "Toggle this to True to force the daemon to sync with these settings immediately.",
+       "default": false
+    }
+  },
+  "additionalProperties": false,
+  "type": "object"
+}

@@ -1,0 +1,24 @@
+/*
+    See the JupyterLab Developer Guide for useful CSS Patterns:
+
+    https://jupyterlab.readthedocs.io/en/stable/developer/css.html
+*/
+
+.jp-GPUStatus {
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  font-family: var(--jp-ui-font-family);
+  font-size: var(--jp-ui-font-size1);
+  color: var(--jp-ui-font-color1);
+  background: transparent;
+  cursor: default;
+}
+
+.jp-GPUStatus:hover {
+  background-color: var(--jp-layout-color2);
+}
+
+.jp-GPUStatus span {
+  white-space: nowrap;
+}
